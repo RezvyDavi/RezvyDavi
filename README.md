@@ -57,18 +57,6 @@ flowchart LR
 | **Databases & Cache** | `PostgreSQL` · `MySQL` · `Redis` |
 | **Infrastructure & Tooling** | `Docker` · `Linux` · `Nginx` · `GitHub Actions` |
 
----
-
-## Featured Project
-
-### [`RezvyDavi/entitle`](https://github.com/RezvyDavi/entitle)
-**Universal Entitlement & Usage Limit Engine**
-- Framework-independent core separating domain rules from storage and HTTP layers.
-- Atomic quota enforcement across **In-Memory**, **PostgreSQL** (`pg_advisory_xact_lock` + transactions), and **Redis** (Lua scripts + hybrid persistence).
-- Supports multi-tenant overrides, idempotent consumption, and reserve/commit workflows.
-
----
-
 <div align="center">
 <sub>Open to collaborating on backend architecture, developer tooling, and high-reliability systems.</sub>
 </div>
