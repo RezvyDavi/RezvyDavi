@@ -38,18 +38,3 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
-
-### Featured Project
-
-| Project | Description | Stack |
-|---|---|---|
-| **[entitle](https://github.com/RezvyDavi/entitle)** | Universal Entitlement & Usage Limit Engine for Rust — feature access, plans, multi-tenant overrides, and atomic quota enforcement. | Rust, Tokio, SQLx, PostgreSQL, Redis, Axum, Actix |
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RezvyDavi&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RezvyDavi&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
-</div>
