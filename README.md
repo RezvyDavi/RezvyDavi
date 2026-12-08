@@ -1,40 +1,74 @@
 <div align="center">
 
-# Hi, I'm Rezvy Davi 👋
+# Rezvy Davi
 
-**Backend & Systems Programmer** · Building reliable, type-safe infrastructure and developer tools.
+**Backend Programmer · Distributed Systems & API Architecture**
+
+Designing fault-tolerant server-side systems, high-integrity data layers, and scalable SaaS infrastructure.
 
 [![GitHub](https://img.shields.io/badge/GitHub-RezvyDavi-181717?style=flat-square&logo=github)](https://github.com/RezvyDavi)
-<!-- Ganti atau tambahkan link Anda di bawah ini -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/USERNAME) -->
+<!-- Uncomment dan isi jika ingin menampilkan kontak -->
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/USERNAME) -->
+<!-- [![Portfolio](https://img.shields.io/badge/Web-Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://domain-anda.com) -->
 <!-- [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:email@domain.com) -->
 
 </div>
 
 ---
 
-### About Me
+## Engineering Philosophy
 
-- 🦀 Focusing on **Rust**, **Backend Architecture**, and **Distributed Systems**
-- ⚙️ Interested in **API Design**, **Database Concurrency**, **SaaS Infrastructure**, and **Developer Tooling**
-- 🌱 Always exploring cleaner abstractions, predictable performance, and pragmatic engineering
+I build backend systems where **correctness under concurrency** and **operational predictability** come first:
+
+- **Consistency & Atomicity** — Eliminating read-then-write race conditions through database transactions, advisory/row locks, and atomic Lua scripts.
+- **Retry-Safe APIs** — Designing idempotent endpoints, bounded retries, and deterministic state transitions.
+- **Security by Default** — Fail-closed authorization boundaries, strict tenant isolation, and input/overflow validation.
+- **Maintainable Architecture** — Framework-independent core domain logic separated from transport and storage adapters.
+
+---
+
+## Backend Architecture & Capabilities
+
+```mermaid
+flowchart LR
+    Client["Clients / Gateways"] --> API["API Layer (Auth, Rate Limit, Idempotency)"]
+    API --> Domain["Core Domain & Business Rules"]
+    Domain --> Cache["Redis (Atomic Counters & Cache)"]
+    Domain --> DB["PostgreSQL / MySQL (Authoritative State)"]
+    Domain --> Queue["Async Workers & Event Pipelines"]
+```
+
+| Domain | Focus Areas |
+|---|---|
+| **API & Transport** | RESTful design, request validation, idempotency keys, middleware, structured error contracts |
+| **Data & Persistence** | Schema & index design, ACID transactions, optimistic/pessimistic locking, zero-downtime migrations |
+| **Caching & Concurrency** | Cache-aside & write-through strategies, TTL management, distributed locks, atomic counters |
+| **Multi-Tenancy & Auth** | RBAC/ABAC, entitlement & quota enforcement, tenant data isolation, token lifecycle |
+| **Reliability & DevOps** | Containerization, CI/CD pipelines, structured logging, integration & concurrency testing |
 
 ---
 
-### Tech Stack
+## Tech Stack
 
-**Languages & Frameworks**  
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white)
-![Actix Web](https://img.shields.io/badge/Actix_Web-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Databases & Infrastructure**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Category | Technologies |
+|---|---|
+| **Languages** | `PHP` · `TypeScript` · `Rust` · `SQL` |
+| **Backend Frameworks** | `Laravel` · `Node.js` · `Axum` · `Actix Web` |
+| **Databases & Cache** | `PostgreSQL` · `MySQL` · `Redis` |
+| **Infrastructure & Tooling** | `Docker` · `Linux` · `Nginx` · `GitHub Actions` |
 
 ---
+
+## Featured Project
+
+### [`RezvyDavi/entitle`](https://github.com/RezvyDavi/entitle)
+**Universal Entitlement & Usage Limit Engine**
+- Framework-independent core separating domain rules from storage and HTTP layers.
+- Atomic quota enforcement across **In-Memory**, **PostgreSQL** (`pg_advisory_xact_lock` + transactions), and **Redis** (Lua scripts + hybrid persistence).
+- Supports multi-tenant overrides, idempotent consumption, and reserve/commit workflows.
+
+---
+
+<div align="center">
+<sub>Open to collaborating on backend architecture, developer tooling, and high-reliability systems.</sub>
+</div>
